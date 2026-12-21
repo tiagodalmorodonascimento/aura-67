@@ -1,4 +1,4 @@
-# Aura 67
+# NEXO
 
 Aplicação web responsiva de evolução pessoal e social. A experiência combina atividades, projetos privados, planos comportamentais, temporadas mensais, perfis, Momentos e conversas privadas.
 
@@ -42,3 +42,15 @@ Credenciais administrativas não devem ser registradas neste arquivo nem version
 O projeto Android usa Capacitor e fica em `android/`. Para preparar e gerar o APK de teste neste computador, execute `npm run mobile:apk`. O script sincroniza os arquivos web, compila com o JDK 21 isolado em `.tools/` e cria `releases/Aura67-v0.1.0-debug.apk`.
 
 O APK debug serve para instalação e testes internos. Uma publicação na Play Store exige uma chave de assinatura de produção protegida, Android App Bundle (`.aab`), política de privacidade definitiva, configuração nativa do Google OAuth e Firebase Cloud Messaging para push.
+
+
+## Portal NEXO integrado
+O código do portal está em `nexo-portal/`. A exportação do portal é publicada na raiz do site, com tarefas, calendário, notas, post-its e Instinto.
+O aplicativo anterior permanece no código-fonte como backup e não faz parte da publicação.
+
+Execute `npm run build` na raiz para gerar o site completo em `site-dist/`.
+A configuração da Vercel usa esse comando e essa pasta. Para visualizar localmente,
+sirva `site-dist/` por HTTP depois do build.
+
+O portal mantém dados locais no navegador. O login do aplicativo anterior não
+é compartilhado com o portal. A sincronização automática com Supabase permanece pendente.

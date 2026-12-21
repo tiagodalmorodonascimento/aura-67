@@ -32,3 +32,8 @@ android/build/
 *.keystore
 android/app/google-services.json
 releases/*.apk
+
+# Saídas geradas do portal NEXO
+site-dist/
+nexo-portal/out/
+nexo-portal/.next/
