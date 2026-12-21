@@ -1,5 +1,6 @@
 {
-  "buildCommand": "npm run build",
-  "outputDirectory": "site-dist",
-  "framework": null
+  "framework": null,
+  "installCommand": "true",
+  "buildCommand": "node scripts/build-nexo.mjs",
+  "outputDirectory": "site-dist"
 }

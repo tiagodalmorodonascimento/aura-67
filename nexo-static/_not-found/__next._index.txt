@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[6363,[],""]
+3:I[2567,[],""]
+:HL["/_next/static/css/b86b764b626f0b8c.css","style"]
+:HL["/_next/static/css/736191aaa07ffe1e.css","style"]
+0:{"rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/b86b764b626f0b8c.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/736191aaa07ffe1e.css","precedence":"next"}]],["$","html",null,{"lang":"pt-BR","children":["$","body",null,{"className":"antialiased","children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"110bqu6HdRc2yQs0k1kbH"}

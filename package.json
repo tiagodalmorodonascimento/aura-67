@@ -7,7 +7,8 @@
     "mobile:prepare": "node scripts/build-mobile.mjs && cap sync android",
     "mobile:open": "npm run mobile:prepare && cap open android",
     "mobile:apk": "powershell -ExecutionPolicy Bypass -File scripts/build-android.ps1",
-    "build": "node scripts/build-nexo.mjs"
+    "build": "node scripts/build-nexo.mjs",
+    "portal:export": "npm --prefix nexo-portal ci && npm --prefix nexo-portal run build && node scripts/export-nexo.mjs"
   },
   "dependencies": {
     "@capacitor/android": "8.5.0",

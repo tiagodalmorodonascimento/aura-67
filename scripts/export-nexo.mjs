@@ -1,0 +1,10 @@
+import {cpSync,existsSync,rmSync} from 'node:fs';
+import {resolve,dirname} from 'node:path';
+import {fileURLToPath} from 'node:url';
+const root=resolve(dirname(fileURLToPath(import.meta.url)),'..');
+const source=resolve(root,'nexo-portal','out');
+const target=resolve(root,'nexo-static');
+if(!existsSync(resolve(source,'index.html')))throw new Error('Compile o portal primeiro.');
+rmSync(target,{recursive:true,force:true});
+cpSync(source,target,{recursive:true});
+console.log('Exportação do NEXO atualizada.');
